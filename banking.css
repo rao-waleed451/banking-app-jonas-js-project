@@ -1,0 +1,261 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Poppins, sans-serif;
+    background-color: rgb(243, 243, 243);
+}
+.flex{
+    display: flex;
+}
+.top{
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: yellow; */
+}
+.good_evening{
+        font-size: 22px;
+        font-weight: 700;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+.logo{
+    max-width: 20px;
+    
+}
+.userInput i{
+    color: black;
+    font-size: 30px;
+    justify-self: center;
+    /* background-color: black; */
+}
+.userInput{
+    align-items: center;
+    gap: 20px;
+}
+input{
+    border: none;
+    outline: none;
+    background-color: rgb(255, 255, 255);
+    height: 40px;
+    width: 140px;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+}
+input::placeholder{
+    text-align: center;
+}
+.main{
+      opacity: 0;
+}
+.transition{
+    transition: all 3s ease;
+}
+.balance{
+    justify-content: space-between;
+    max-width: 70%;
+    margin: auto;
+    margin-top: 20px;
+}
+.Current_balance{
+    font-size: 22px;
+    font-weight: 600;
+}
+.balance_date{
+    flex-direction: column;
+}
+.date{
+    color: rgb(199, 198, 199);
+}
+.balance_amount{
+    font-size: 45px;
+    font-weight: 500;
+}
+
+.main_app{
+    max-width: 80%;
+    /* background-color: aqua; */
+    margin: auto;
+    height: 90vh;
+    max-height: 90vh;
+    gap: 10px;
+  
+}
+.app_left{
+    width: 55%;
+    /* background-color: aquamarine; */
+    overflow: scroll;
+    border-radius: 5px;
+    margin-top: 30px;
+
+
+    
+}
+.deposit{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    justify-content: space-between;
+    background-color: white;
+    border-bottom: .5px solid rgb(205, 203, 203);
+    /* gap: 90%; */
+
+    & .left_date{
+          background-color: rgb(89, 194, 120);
+          padding: 3px 6px;
+          border-radius: 20px;
+          color: white;
+          display: flex;
+          gap: 4px;
+          
+    }
+    & .deposit_date{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+}
+.withdrawl{
+     display: flex;
+    align-items: center;
+    padding: 20px;
+    justify-content: space-between;
+    background-color: white;
+    border-bottom: .5px solid rgb(205, 203, 203);
+
+    
+    & .left_date{
+          background-color: rgb(238, 57, 92);
+          padding: 3px 6px;
+          border-radius: 20px;
+          color: white;
+          display: flex;
+          gap: 4px;
+          
+    }
+    & .withdrawl_date{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+}
+
+.app_right{
+    flex-direction: column;
+     margin-top: 30px;
+     gap: 10px;
+
+    & .transfer_money{
+        flex-direction: column;
+        background:linear-gradient(270deg,yellow,rgb(176, 176, 6));
+        padding:20px 55px;
+        width: 100%;
+        height: auto;
+        gap: 10px;
+        border-radius: 8px;
+
+        & .transfer_text p{
+            padding-left: 15px;
+            padding-right: 55px;
+        }
+
+        & .inputs{
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        & .input{
+            border-radius: 8px;
+        
+        }
+
+    }
+    & .request_money{
+        flex-direction: column;
+        background:linear-gradient(270deg,rgb(85, 169, 130),rgb(11, 230, 128));
+        padding:20px 55px;
+        width: 100%;
+        height: auto;
+        gap: 10px;
+        border-radius: 8px;
+
+        & .transfer_text p{
+            padding-left: 15px;
+            padding-right: 55px;
+        }
+
+        & .inputs{
+            gap: 10px;
+            justify-content: start;
+            align-items: center;
+        }
+
+        & .input{
+            border-radius: 8px;
+            /* background-color: transparent; */
+        }
+
+    }
+    & .close_money{
+        flex-direction: column;
+        background:linear-gradient(270deg,rgb(221, 62, 99),rgb(239, 19, 71));
+        padding:20px 55px;
+        width: 100%;
+        height: auto;
+        gap: 10px;
+        border-radius: 8px;
+
+        & .transfer_text p{
+            padding-left: 15px;
+            padding-right: 55px;
+        }
+
+        & .inputs{
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        & .input{
+            border-radius: 8px;
+        }
+
+    }
+}
+
+.last{
+     margin: auto;
+    margin-top: 20px;
+    width: 80%;
+   
+    justify-content: space-between;
+    align-items: center;
+
+    & span{
+        padding-left: 5px;
+    }
+
+    & .last_texts{
+        gap: 20px;
+        align-items: center;
+
+        & .green{
+            color: rgb(11, 230, 128);
+            font-size: 25px;
+        }
+        & .red{
+            color: rgb(239, 19, 71);
+            font-size: 25px;
+        }
+    }
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking App</title>
+    <link rel="stylesheet" href="banking.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+     <nav>
+        <div class="top flex container">
+            <div class="good_evening">Login to account</div>
+            <div class="logo"><img src="logo nav.png" alt=""></div>
+            <div class="userInput flex">
+                <input type="text" placeholder="USER" class="user">
+                <input type="number" placeholder="ID" class="id">
+                <i class="fa-sharp fa-solid fa-arrow-right-long loginBtn"></i>
+                
+            </div>
+        </div><!--top-->
+    </nav>
+        <div class="main">
+               <div class="balance flex">
+        <div class="balance_date flex">
+            <span class="Current_balance">Current Balance</span>
+            <span class="date">As of 29/06/2025, 22:33</span>
+        </div>
+        <div class="balance_amount">25 952,59 €</div>
+    </div><!--balance-->
+        
+        <div class="main_app flex">
+            <div class="app_left">
+                <div class="deposit">
+                    <div class="deposit_date flex">
+                       <div class="left_date flex">
+                        <span class="no">8</span>
+                      <span class="text">Deposit</span>
+                      </div>
+                      <div class="date_app">12/03/2020</div>
+                    </div>
+                    <div class="deposit_amount">
+                        1300,00 €
+                    </div>
+                    </div><!--deposit-->
+                <div class="withdrawl">
+                    <div class="withdrawl_date flex">
+                      <div class="left_date flex">
+                        <span class="no">8</span>
+                      <span class="text">withdrawl</span>
+                      </div>
+                      <div class="date_app">12/03/2020</div>
+                    </div>
+                    <div class="withdrawl_amount">
+                        -1300,00 €
+                    </div>
+                    </div><!--deposit-->
+                
+            </div>
+            <div class="app_right flex">
+                <div class="transfer_money flex">
+                    <h2>Transfer Money</h2>
+                    <div class="inputs flex">
+                        <input type="text"  class="transferto input">
+                        <input type="number"  class="transferamount input">
+                        <i class="fa-sharp fa-solid fa-arrow-right-long transferBtn"></i>
+                    </div>
+                    <div class="transfer_text flex">
+                        <p>transfer to</p>
+                        <p>Amount</p>
+                    </div>
+                </div><!--transfer money-->
+                <div class="request_money flex">
+                    <h2>Request loan</h2>
+                    <div class="inputs flex">
+                        
+                        <input type="number" class="input loanamount">
+                        <i class="fa-sharp fa-solid fa-arrow-right-long loanBtn"></i>
+                    </div>
+                    <div class="transfer_text flex">
+                        
+                        <p>Amount</p>
+                    </div>
+                </div><!--transfer money-->
+                <div class="close_money flex">
+                    <h2>Close account</h2>
+                    <div class="inputs flex">
+                        <input type="text" class="input closeaccount" >
+                        <input type="password" class="input closepin">
+                        <i class="fa-sharp fa-solid fa-arrow-right-long closeBtn"></i>
+                    </div>
+                    <div class="transfer_text flex">
+                        <p>confirm user</p>
+                        <p>confirm pin</p>
+                    </div>
+                </div><!--transfer money-->
+            </div><!--app_right-->
+        </div><!--main_app-->
+        
+
+        <div class="last flex">
+            <div class="last_texts flex">
+                <p>
+                    in <span class="green ins">27 035,20 €</span>
+                </p>
+                <p>
+                    out <span class="red out">27 035,20 €</span>
+                </p>
+                <p>
+                    interest <span class="green int">27 035,20 €</span>
+                </p>
+                <p class="sort">
+                   <i class="fa-solid fa-arrow-down-long"></i> sort
+                </p>
+            </div>
+            <div class="last_timer">
+                you will be log out in <span class="timer">10:00</span>
+            </div>
+
+        </div>
+        </div><!--main-->
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="gsap.js"></script>
+        <script src="practice.js"></script>
+    <!-- <script src="banking.js"></script> -->
+</body>
+</html>
